@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "article": "articles/2026-11-30-dirichlet-multinomial-update.md",
+  "terms": [
+    {
+      "term": "Dirichlet distribution",
+      "definition": "A probability distribution over vectors of nonnegative category probabilities that sum to one. Its positive parameter vector controls the distribution's center and concentration. It is a natural prior for a multinomial probability vector because multiplying its density by a multinomial likelihood preserves the same distribution family."
+    },
+    {
+      "term": "Multinomial distribution",
+      "definition": "A distribution for counts across a fixed set of mutually exclusive categories in a fixed number of trials. It assumes each trial follows the same category probabilities and, in its usual form, trials are independent. The count vector sums to the total number of trials."
+    },
+    {
+      "term": "Conjugate prior",
+      "definition": "A prior is conjugate to a likelihood when the posterior belongs to the same distribution family as the prior. Conjugacy can make updating algebraically convenient, as with a Dirichlet prior and multinomial data, but it does not guarantee that the model's assumptions suit a particular study."
+    },
+    {
+      "term": "Probability simplex",
+      "definition": "The set of vectors whose components are nonnegative and sum to one. A categorical probability vector lives on this constrained space. The components cannot be chosen independently because increasing one probability changes how much probability remains for the others."
+    },
+    {
+      "term": "Pseudo-count",
+      "definition": "An informal interpretation of a Dirichlet parameter as prior count-like weight for a category. Pseudo-counts are not necessarily observations that were actually collected. Their influence depends on the prior parameter values and on the amount and structure of the observed data."
+    },
+    {
+      "term": "Posterior mean",
+      "definition": "The expected value of a parameter under its posterior distribution after conditioning on observed data and a model. For a Dirichlet distribution, component $i$ has mean $\\alpha_i/\\sum_j\\alpha_j$. A posterior mean summarizes location, not the full uncertainty."
+    },
+    {
+      "term": "Marginal distribution",
+      "definition": "The distribution of one component or parameter considered by itself, after accounting for the other components. Each component of a Dirichlet vector has a beta marginal. These separate marginals do not make the components independent."
+    },
+    {
+      "term": "Beta distribution",
+      "definition": "A continuous distribution on the interval from zero to one, parameterized by two positive shape parameters. It can describe uncertainty about one probability. In a Dirichlet model, a component has a beta marginal whose second parameter is the sum of the other Dirichlet parameters."
+    },
+    {
+      "term": "Posterior predictive probability",
+      "definition": "The probability assigned to a future observation after averaging over uncertainty in model parameters using the posterior. Under the categorical model with a Dirichlet posterior, the probability that the next observation is in category $i$ equals that component's posterior mean."
+    },
+    {
+      "term": "Headless renderer",
+      "definition": "A plotting backend that produces image files without requiring a graphical desktop or opening an interactive window. Matplotlib's `Agg` backend supports this kind of export, which is useful in command-line, server, and automated workflows."
+    }
+  ]
+}
