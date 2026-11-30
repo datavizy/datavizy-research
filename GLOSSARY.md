@@ -1315,3 +1315,46 @@ A transductive graph embedding approach that samples biased random walks and lea
 ### GraphSAGE
 
 An inductive graph representation approach that learns to construct node embeddings using information aggregated from neighborhoods. It can use node properties as well as graph structure, and can represent unseen nodes when the required inputs and neighborhood information are available.
+
+
+<!-- publication:2026-11-30 -->
+
+## 2026-11-30
+
+Source note: [2026-11-30](articles/2026-11-30-dirichlet-multinomial-update.md).
+
+### Dirichlet distribution
+
+A probability distribution over vectors of nonnegative category probabilities that sum to one. Its positive parameter vector controls the distribution's center and concentration. It is a natural prior for a multinomial probability vector because multiplying its density by a multinomial likelihood preserves the same distribution family.
+
+### Multinomial distribution
+
+A distribution for counts across a fixed set of mutually exclusive categories in a fixed number of trials. It assumes each trial follows the same category probabilities and, in its usual form, trials are independent. The count vector sums to the total number of trials.
+
+### Conjugate prior
+
+A prior is conjugate to a likelihood when the posterior belongs to the same distribution family as the prior. Conjugacy can make updating algebraically convenient, as with a Dirichlet prior and multinomial data, but it does not guarantee that the model's assumptions suit a particular study.
+
+### Probability simplex
+
+The set of vectors whose components are nonnegative and sum to one. A categorical probability vector lives on this constrained space. The components cannot be chosen independently because increasing one probability changes how much probability remains for the others.
+
+### Pseudo-count
+
+An informal interpretation of a Dirichlet parameter as prior count-like weight for a category. Pseudo-counts are not necessarily observations that were actually collected. Their influence depends on the prior parameter values and on the amount and structure of the observed data.
+
+### Posterior mean
+
+The expected value of a parameter under its posterior distribution after conditioning on observed data and a model. For a Dirichlet distribution, component $i$ has mean $\alpha_i/\sum_j\alpha_j$. A posterior mean summarizes location, not the full uncertainty.
+
+### Marginal distribution
+
+The distribution of one component or parameter considered by itself, after accounting for the other components. Each component of a Dirichlet vector has a beta marginal. These separate marginals do not make the components independent.
+
+### Beta distribution
+
+A continuous distribution on the interval from zero to one, parameterized by two positive shape parameters. It can describe uncertainty about one probability. In a Dirichlet model, a component has a beta marginal whose second parameter is the sum of the other Dirichlet parameters.
+
+### Posterior predictive probability
+
+The probability assigned to a future observation after averaging over uncertainty in model parameters using the posterior. Under the categorical model with a Dirichlet posterior, the probability that the next observation is in category $i$ equals that component's posterior mean.
