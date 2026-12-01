@@ -37,3 +37,4 @@
 | 2026-11-26 | [When Correlation Makes Data Smaller: PCA for Signals, Noise, and Features](articles/2026-11-26-pca-correlated-signals.md) | statistics and reproducible research | <!-- publication:2026-11-26 -->
 | 2026-11-27 | [From Graphs to Vectors: What Embeddings Keep, and What They Leave Behind](articles/2026-11-27-graphs-to-vectors-embeddings.md) | statistical analysis and exploratory research | <!-- publication:2026-11-27 -->
 | 2026-11-30 | [One Simple Update for Many Categories: The Dirichlet Distribution](articles/2026-11-30-dirichlet-multinomial-update.md) | data visualization and scientific communication | <!-- publication:2026-11-30 -->
+| 2026-12-01 | [From Rows to Rhythm: Summaries, Time Series, and Trustworthy Plots](articles/2026-12-01-rows-rhythm-summaries-time-series-trustworthy-plots.md) | data visualization and scientific communication | <!-- publication:2026-12-01 -->

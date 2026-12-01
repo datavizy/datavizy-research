@@ -1358,3 +1358,42 @@ A continuous distribution on the interval from zero to one, parameterized by two
 ### Posterior predictive probability
 
 The probability assigned to a future observation after averaging over uncertainty in model parameters using the posterior. Under the categorical model with a Dirichlet posterior, the probability that the next observation is in category $i$ equals that component's posterior mean.
+
+
+<!-- publication:2026-12-01 -->
+
+## 2026-12-01
+
+Source note: [2026-12-01](articles/2026-12-01-rows-rhythm-summaries-time-series-trustworthy-plots.md).
+
+### Aggregation
+
+A calculation that reduces multiple observations in a group to a summary, such as a sum, mean, minimum, or count. The chosen aggregation encodes the question being asked, so it must match the measurement and the intended interpretation.
+
+### Pivot table
+
+A summary arranged across one or more categorical dimensions, with values in cells calculated by an aggregation. Empty cells can mean that no records were observed for that combination, not that the measured value was zero.
+
+### Cross-tabulation
+
+A table that counts combinations of categorical variables. It can be normalized to show proportions instead of counts, but the resulting proportions describe the represented records and do not by themselves support causal or population-level conclusions.
+
+### Row normalization
+
+Dividing each count in a table row by that row's total. For a nonempty row, the resulting proportions sum to one and describe the composition within that row, making comparisons less dependent on differing row sizes.
+
+### Resampling
+
+Grouping time-indexed observations into a different time frequency, then applying an aggregation such as sum or mean. The interval boundaries and aggregation must suit the data's meaning and sampling schedule.
+
+### Rolling window
+
+A moving subset of observations used to calculate a statistic repeatedly along an ordered series. A fixed number of observations is not necessarily a fixed duration when timestamps are irregular.
+
+### Forward fill
+
+A missing-value rule that copies the most recent valid observation into later missing positions. It can be suitable for some persistent states, but it can imply false stability when applied to measurements that change over time.
+
+### Missing observation
+
+A value that was not recorded or is unavailable. It differs from a measured zero and from a group with no rows; conflating these states can distort summaries and visual interpretations.
