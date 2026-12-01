@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-01",
+  "article": "articles/2026-12-01-rows-rhythm-summaries-time-series-trustworthy-plots.md",
+  "terms": [
+    {
+      "term": "Aggregation",
+      "definition": "A calculation that reduces multiple observations in a group to a summary, such as a sum, mean, minimum, or count. The chosen aggregation encodes the question being asked, so it must match the measurement and the intended interpretation."
+    },
+    {
+      "term": "Pivot table",
+      "definition": "A summary arranged across one or more categorical dimensions, with values in cells calculated by an aggregation. Empty cells can mean that no records were observed for that combination, not that the measured value was zero."
+    },
+    {
+      "term": "Cross-tabulation",
+      "definition": "A table that counts combinations of categorical variables. It can be normalized to show proportions instead of counts, but the resulting proportions describe the represented records and do not by themselves support causal or population-level conclusions."
+    },
+    {
+      "term": "Row normalization",
+      "definition": "Dividing each count in a table row by that row's total. For a nonempty row, the resulting proportions sum to one and describe the composition within that row, making comparisons less dependent on differing row sizes."
+    },
+    {
+      "term": "Resampling",
+      "definition": "Grouping time-indexed observations into a different time frequency, then applying an aggregation such as sum or mean. The interval boundaries and aggregation must suit the data's meaning and sampling schedule."
+    },
+    {
+      "term": "Rolling window",
+      "definition": "A moving subset of observations used to calculate a statistic repeatedly along an ordered series. A fixed number of observations is not necessarily a fixed duration when timestamps are irregular."
+    },
+    {
+      "term": "Forward fill",
+      "definition": "A missing-value rule that copies the most recent valid observation into later missing positions. It can be suitable for some persistent states, but it can imply false stability when applied to measurements that change over time."
+    },
+    {
+      "term": "Missing observation",
+      "definition": "A value that was not recorded or is unavailable. It differs from a measured zero and from a group with no rows; conflating these states can distort summaries and visual interpretations."
+    },
+    {
+      "term": "Finite numeric value",
+      "definition": "A real numeric value that is neither positive nor negative infinity and is not NaN. The documented CSV visualizer omits rows when any required plotting value fails numeric conversion or is nonfinite."
+    },
+    {
+      "term": "Descriptive analysis",
+      "definition": "Methods that summarize or display the data at hand, such as means, counts, and plots. Descriptive patterns alone do not establish statistical significance, causation, or generalizability beyond the observed data."
+    }
+  ]
+}
