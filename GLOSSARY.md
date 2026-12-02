@@ -1397,3 +1397,34 @@ A missing-value rule that copies the most recent valid observation into later mi
 ### Missing observation
 
 A value that was not recorded or is unavailable. It differs from a measured zero and from a group with no rows; conflating these states can distort summaries and visual interpretations.
+
+
+<!-- publication:2026-12-02 -->
+
+## 2026-12-02
+
+Source note: [2026-12-02](articles/2026-12-02-from-csv-rows-to-reliable-numerical-pictures.md).
+
+### NumPy array
+
+A multidimensional container for values with a common data type. Its shape describes the number of elements along each axis, while metadata such as dtype and strides describe representation and access. Array operations let numerical code process collections of values as units rather than relying on a Python loop for every element.
+
+### Vectorization
+
+Expressing a computation over a collection of values as an array operation instead of explicitly iterating over individual elements in Python. Vectorized code can be concise and can delegate work to optimized low-level implementations, though it does not guarantee a speedup or determine whether the calculation is scientifically suitable.
+
+### Dtype
+
+The data type shared by elements in a homogeneous numerical array, such as an integer, floating-point, or complex type. Dtype affects representable values and arithmetic behavior. Inspecting it can reveal why a conversion loses fractions or why an operation produces a complex result.
+
+### Stride
+
+The byte step associated with an array axis when locating an element in memory. Together with shape and a data pointer, strides describe how indices map to storage. They can represent layouts such as row-major storage and allow some transformations to refer to existing data without copying it.
+
+### View
+
+An array object that presents data from an existing array, often with a different shape or stride pattern, without allocating an independent data buffer. Because a view may share memory with its source, modifying values through one object can affect the other.
+
+### Row-major order
+
+A memory layout in which the elements of each row are stored consecutively before moving to the next row. It is also called C order. In NumPy, layout affects strides and can matter when exchanging arrays with software that expects a particular memory convention.
