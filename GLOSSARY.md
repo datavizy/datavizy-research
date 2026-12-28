@@ -1428,3 +1428,46 @@ An array object that presents data from an existing array, often with a differen
 ### Row-major order
 
 A memory layout in which the elements of each row are stored consecutively before moving to the next row. It is also called C order. In NumPy, layout affects strides and can matter when exchanging arrays with software that expects a particular memory convention.
+
+
+<!-- publication:2026-12-28 -->
+
+## 2026-12-28
+
+Source note: [2026-12-28](articles/2026-12-28-geoplan-geometry-driving-planner.md).
+
+### Geometric foundation model
+
+A model designed to learn geometric structure from visual inputs, such as relationships across multiple images. In the supplied abstract, GeoPlan adapts VGGT-$\Omega$ and reuses its cross-frame processing and camera-pose prediction capabilities.
+
+### Camera pose
+
+A camera's position and orientation relative to a coordinate frame. Pose predictions across images can represent motion, but they require appropriate scale and frame interpretation before being treated as a practical vehicle trajectory.
+
+### Trajectory
+
+A sequence of positions, often associated with future times, describing intended or observed motion. A trajectory's meaning depends on its units, coordinate frame, timing, and whether it is a prediction or a reference.
+
+### Learnable prompt
+
+A trainable input representation adjusted during model training. GeoPlan's abstract describes prompts used as placeholders for future image frames, enabling the geometric model to predict corresponding camera poses.
+
+### Scale recovery
+
+The process of determining or restoring the magnitude of geometric estimates so their distances correspond to a meaningful scale. The abstract says GeoPlan uses scale recovery but does not specify its exact procedure.
+
+### Coordinate transformation
+
+A mathematical conversion of positions or vectors between reference frames, potentially involving translation and rotation. It is essential to interpreting camera-relative estimates as vehicle-relative or otherwise consistently referenced positions.
+
+### Self-distillation
+
+A training approach in which model outputs or related internal predictions provide guidance for learning. The abstract says GeoPlan uses reconstructions of future frames as privileged self-distillation, but the supplied summary does not state its loss formula.
+
+### Open-loop evaluation
+
+An evaluation setting where predictions are assessed against recorded outcomes without the tested policy changing the subsequent environment. It can measure prediction behavior, but does not alone establish interactive closed-loop performance.
+
+### Closed-loop evaluation
+
+An evaluation in which a planner's actions affect what happens next, commonly in a simulator or interactive system. It probes behavior over repeated decisions, though its conclusions depend on the fidelity and coverage of the evaluation environment.
