@@ -1471,3 +1471,42 @@ An evaluation setting where predictions are assessed against recorded outcomes w
 ### Closed-loop evaluation
 
 An evaluation in which a planner's actions affect what happens next, commonly in a simulator or interactive system. It probes behavior over repeated decisions, though its conclusions depend on the fidelity and coverage of the evaluation environment.
+
+
+<!-- publication:2026-12-30 -->
+
+## 2026-12-30
+
+Source note: [2026-12-30](articles/2026-12-30-make-motion-evidence-visible-4d-video.md).
+
+### Vision-language model (VLM)
+
+A model designed to work with visual inputs and language, such as answering a question about a video. In the paper’s described framework, the VLM receives organized motion observations alongside visual context to support reasoning about the question.
+
+### 4D perception
+
+Perception that represents a scene across three spatial dimensions and time. The abstract describes a frozen 4D perception model as a source of motion evidence, but does not specify its internal representation or implementation details.
+
+### Query grounding
+
+Connecting the objects or events mentioned in a question to relevant regions or entities in visual data. Here, the abstract says query grounding localizes relevant objects over time so subsequent tracking and motion measurements focus on what the question refers to.
+
+### Point tracking
+
+Following selected image points across video frames to establish which observations correspond over time. Tracking can provide a basis for describing movement, but correspondence errors, occlusion, and changes in appearance can make trajectories unreliable.
+
+### Correspondence
+
+An association between observations that are treated as the same point or object at different times. Reliable correspondences are essential for measuring change; a mistaken match can create a false jump or misleading trajectory.
+
+### Camera motion
+
+Movement or change of the camera viewpoint while a video is recorded. It can shift image locations independently of an object’s movement, so image-plane changes must be interpreted with the camera’s behavior in mind.
+
+### Image-plane displacement
+
+A change in an object's location measured in image coordinates, such as pixels between two frames. It is not automatically a real-world distance or speed, and its interpretation depends on frame timing, camera motion, and coordinate conventions.
+
+### Macro average precision (macro AP)
+
+An evaluation summary that averages average-precision values across classes or categories, giving each category equal weight in the macro average. The supplied abstract reports macro AP for CameraBench but does not describe its detailed evaluation protocol.
