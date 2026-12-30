@@ -40,3 +40,4 @@
 | 2026-12-01 | [From Rows to Rhythm: Summaries, Time Series, and Trustworthy Plots](articles/2026-12-01-rows-rhythm-summaries-time-series-trustworthy-plots.md) | data visualization and scientific communication | <!-- publication:2026-12-01 -->
 | 2026-12-02 | [From CSV Rows to Reliable Numerical Pictures](articles/2026-12-02-from-csv-rows-to-reliable-numerical-pictures.md) | data visualization and scientific communication | <!-- publication:2026-12-02 -->
 | 2026-12-28 | [GeoPlan: When Geometry Becomes a Driving Planner](articles/2026-12-28-geoplan-geometry-driving-planner.md) | data visualization and scientific communication | <!-- publication:2026-12-28 -->
+| 2026-12-30 | [Make Motion Evidence Visible: Connecting Video Questions to 4D Change](articles/2026-12-30-make-motion-evidence-visible-4d-video.md) | data visualization and scientific communication | <!-- publication:2026-12-30 -->
