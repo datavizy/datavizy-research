@@ -1510,3 +1510,46 @@ A change in an object's location measured in image coordinates, such as pixels b
 ### Macro average precision (macro AP)
 
 An evaluation summary that averages average-precision values across classes or categories, giving each category equal weight in the macro average. The supplied abstract reports macro AP for CameraBench but does not describe its detailed evaluation protocol.
+
+
+<!-- publication:2026-12-31 -->
+
+## 2026-12-31
+
+Source note: [2026-12-31](articles/2026-12-31-planning-enough-hits-conformal-inference.md).
+
+### Hit
+
+A candidate outcome that meets a success criterion specified for a screening task. The criterion should be defined before evaluating results, because changing it changes the count being studied.
+
+### Success count
+
+The number of candidates in a sequence or batch whose outcomes satisfy the hit criterion. Count inference asks what can be supported about this total, rather than treating each candidate prediction as the whole scientific question.
+
+### A-Hit
+
+The paper’s procedure for a target hit count. As described in the abstract, it identifies the first sequence length at which there is sufficient evidence that the sequence contains at least the target number of hits.
+
+### B-Hit
+
+The paper’s procedure for a fixed-size batch candidate sequence. It reports the largest integer count for which the data provide sufficient evidence that the batch contains at least that many hits.
+
+### Conformal inference
+
+A family of prediction-based methods that use calibration data to construct assessments with finite-sample properties under conditions such as exchangeability. The abstract uses conformal p-values to test nested claims about success counts.
+
+### Calibration data
+
+Labeled examples used to construct or calibrate a prediction-based procedure. Their relationship to the candidates under analysis matters; the paper abstract states that labeled calibration data are used, but does not prescribe a particular sampling protocol.
+
+### Prediction score
+
+A numeric quantity produced by a prediction method and used to rank or assess candidate outcomes. The paper abstract says its procedures use prediction scores, but does not specify a score formula.
+
+### Nested hypotheses
+
+A sequence of related claims where a stronger count claim implies weaker ones. For example, at least four hits implies at least three. Testing such claims makes a count-oriented summary possible.
+
+### Exchangeability
+
+A condition that, informally, treats relevant observations as symmetrically arranged for the purpose of inference. The paper abstract states its finite-sample overstatement control under exchangeability; this should not be assumed automatically when populations or conditions change.

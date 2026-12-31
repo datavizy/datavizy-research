@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-31",
+  "article": "articles/2026-12-31-planning-enough-hits-conformal-inference.md",
+  "terms": [
+    {
+      "term": "Hit",
+      "definition": "A candidate outcome that meets a success criterion specified for a screening task. The criterion should be defined before evaluating results, because changing it changes the count being studied."
+    },
+    {
+      "term": "Success count",
+      "definition": "The number of candidates in a sequence or batch whose outcomes satisfy the hit criterion. Count inference asks what can be supported about this total, rather than treating each candidate prediction as the whole scientific question."
+    },
+    {
+      "term": "A-Hit",
+      "definition": "The paper’s procedure for a target hit count. As described in the abstract, it identifies the first sequence length at which there is sufficient evidence that the sequence contains at least the target number of hits."
+    },
+    {
+      "term": "B-Hit",
+      "definition": "The paper’s procedure for a fixed-size batch candidate sequence. It reports the largest integer count for which the data provide sufficient evidence that the batch contains at least that many hits."
+    },
+    {
+      "term": "Conformal inference",
+      "definition": "A family of prediction-based methods that use calibration data to construct assessments with finite-sample properties under conditions such as exchangeability. The abstract uses conformal p-values to test nested claims about success counts."
+    },
+    {
+      "term": "Calibration data",
+      "definition": "Labeled examples used to construct or calibrate a prediction-based procedure. Their relationship to the candidates under analysis matters; the paper abstract states that labeled calibration data are used, but does not prescribe a particular sampling protocol."
+    },
+    {
+      "term": "Prediction score",
+      "definition": "A numeric quantity produced by a prediction method and used to rank or assess candidate outcomes. The paper abstract says its procedures use prediction scores, but does not specify a score formula."
+    },
+    {
+      "term": "Nested hypotheses",
+      "definition": "A sequence of related claims where a stronger count claim implies weaker ones. For example, at least four hits implies at least three. Testing such claims makes a count-oriented summary possible."
+    },
+    {
+      "term": "Exchangeability",
+      "definition": "A condition that, informally, treats relevant observations as symmetrically arranged for the purpose of inference. The paper abstract states its finite-sample overstatement control under exchangeability; this should not be assumed automatically when populations or conditions change."
+    },
+    {
+      "term": "Nonfinite value",
+      "definition": "A numeric value such as positive infinity, negative infinity, or NaN that is not a finite real measurement. The CSV visualizer omits rows with nonfinite selected values, along with rows whose selected values are missing or unparsable."
+    }
+  ]
+}
